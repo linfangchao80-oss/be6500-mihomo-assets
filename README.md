@@ -1,0 +1,1 @@
+# be6500-mihomo-assets
